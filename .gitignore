@@ -1,0 +1,24 @@
+﻿Library/
+Temp/
+Obj/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+.vs/
+.utmp/
+*.csproj
+*.sln
+*.suo
+*.user
+*.vsconfig
+*.apk
+*.aab
+*.dll
+VR edit_BurstDebugInformation_DoNotShip/
+t1_BackUpThisFolder_ButDontShipItWithYourGame/
+t2_BackUpThisFolder_ButDontShipItWithYourGame/
+t3_BackUpThisFolder_ButDontShipItWithYourGame/
+t4_BackUpThisFolder_ButDontShipItWithYourGame/
+t5_BackUpThisFolder_ButDontShipItWithYourGame/
